@@ -3,29 +3,65 @@
 
     display: grid;
 
-};
-
-.intro {
-
-    display: grid;
-
-    grid-template-rows: 100px 200px;
-
 }
+
 
 .sidebar {
 
-    display: grid;
+    justify-self: center;
+
+    border: 2px solid;
+
+    margin: 2vh;
+
+    padding: 2vh;
+
+    max-width: 50vh;
+
+    max-height: 100vh;
+
 }
 
-h1 h2 {
+#css-zen-garden {
 
-font-family: "Roboto", sans-serif;
+    margin: 1vh;
 
+}
+
+body {
+
+    font-family: "Roboto", sans-serif;
+
+    font-size: 16px;
+
+    line-height: 125%;
+
+}
+
+h1, h2, h3 {
+
+    text-align: center;
+
+    text-shadow: 1px 1px rgb(75, 9, 86);
+
+    color:blueviolet;
+
+}
+
+a:visited {
+
+    color: purple;
+
+}
+
+a:focus {
+
+    color: red;
+    
 }
 
 a:hover {
 
-    background-color: bisque;
+    background-color: rgba(187, 148, 101, .5);
 
 }
