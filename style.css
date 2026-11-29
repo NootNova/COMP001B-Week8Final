@@ -1,4 +1,21 @@
 
+#css-zen-garden {
+
+    margin: 1vh;
+
+    background-image: url(media/reachJPEG.jpg);
+
+    background-size: cover;
+
+    background-repeat: no-repeat;
+
+    background-position: center;
+
+    background-attachment: fixed;
+
+
+}
+
 .page-wrapper {
 
     display: block;
@@ -19,7 +36,7 @@
 
     max-width: 40%;
 
-    background-color: white;
+    background-color: rgba(255, 255, 255, .5);
 
 }
 
@@ -30,6 +47,12 @@
     margin-left: 2vh;
 
     margin-right: 2vh;
+
+    padding: 1vh;
+
+    border: 5px solid palevioletred;
+
+    background-color: rgba(255, 255, 255, .5);
 
 }
 
@@ -54,14 +77,7 @@
 
     max-width: 40%;
 
-    background-color: white;
-
-}
-
-#css-zen-garden {
-
-    margin: 1vh;
-
+    background-color: rgba(255, 255, 255, .5);
 }
 
 body {
