@@ -48,6 +48,24 @@ h1, h2, h3 {
 
 }
 
+h1::first-letter {
+
+    font-size: 200%;
+
+}
+
+h2::first-letter {
+
+    font-size: 150%;
+
+}
+
+h3::first-letter {
+
+    font-size: 125%;
+
+}
+
 a:visited {
 
     color: purple;
@@ -57,7 +75,7 @@ a:visited {
 a:focus {
 
     color: red;
-    
+
 }
 
 a:hover {
