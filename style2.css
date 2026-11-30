@@ -3,11 +3,17 @@
 
     margin: 1vh;
 
+    background-image: url(media/Fall.jpg);
+
+    background-size: cover;
+
+    background-repeat: no-repeat;
+
+    background-position: center;
+
+    background-attachment: fixed;
+
 } 
-
-.page-wrapper {
-
-}
 
 .intro {
 
@@ -22,8 +28,6 @@
     padding: 2vh;
 
     max-width: 34%;
-
-    height: min-content;
 
 }
 
@@ -71,11 +75,35 @@ body {
 
 h1, h2, h3 {
 
+    line-height: 150%;
+
     text-align: center;
 
     color: brown;
 
     text-shadow: -1px 1px rgb(246, 130, 7);
+
+}
+
+h1::first-letter, h2::first-letter, h3::first-letter {
+
+    font-style: italic;
+
+    font-size: 1.5em;
+
+}
+
+div p:first-of-type::first-letter {
+
+    font-style: italic;
+
+    font-size: 1.3em;
+
+    font-weight: 500;
+
+    color: rgb(154, 16, 16);
+
+    text-shadow: -1px 1px rgb(246, 130, 7)
 
 }
 
