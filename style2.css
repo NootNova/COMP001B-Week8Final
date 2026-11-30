@@ -7,23 +7,21 @@
 
 .page-wrapper {
 
-    display: grid;
-
-    grid-template-columns: 1fr 2fr;
-
-    grid-auto-flow: dense;
-
-    align-items: start;
-
 }
 
 .intro {
+
+    display: inline-block;
 
     border: 5px double rgb(154, 16, 16);
 
     margin: 2vh;
 
+    margin-left: -0.1%;
+
     padding: 2vh;
+
+    max-width: 34%;
 
     height: min-content;
 
@@ -31,7 +29,19 @@
 
 .main {
 
+    float: right;
 
+    width: 50%;
+
+    margin-left: -3%;
+
+    margin-top: 2vh;
+
+    margin-bottom: 1%;
+
+    padding: 1vh;
+
+    border: 2px solid rgb(154, 16, 16);
 
 }
 
@@ -41,8 +51,11 @@
 
     margin: 2vh;
 
+    margin-left: -0.1%;
+
     padding: 2vh;
 
+    max-width: 34%;
 
 }
 
