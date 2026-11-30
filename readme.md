@@ -6,3 +6,6 @@ Purpose: Making two stylesheets for the same website for the COMP001B Final Proj
 2. 1:19: feel finished with the first stylesheet, will pick up the other later!
 
 3. 11/29 10pm: finished up by taking what I got from the first css file and working on it more with a different layout and am very happy with the second one when compared to the first. checked for errors and none were found turning in the final now!
+
+4. The GitHub Pages URL is as follows: 
+https://nootnova.github.io/COMP001B-Week8Final/
