@@ -9,13 +9,15 @@
 
     display: grid;
 
-    grid-template-columns: 1fr 2fr ;
+    grid-template-columns: 1fr 2fr;
+
+    grid-auto-flow: dense;
+
+    align-items: start;
 
 }
 
 .intro {
-
-    float: left;
 
     border: 5px double rgb(154, 16, 16);
 
@@ -29,20 +31,18 @@
 
 .main {
 
-    float: left;
 
 
 }
 
 .sidebar {
 
-    float: left;
-
-    border: 5px dotted rgb(154, 16, 16);
+    border: 5px double rgb(154, 16, 16);
 
     margin: 2vh;
 
     padding: 2vh;
+
 
 }
 
